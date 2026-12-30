@@ -10,7 +10,6 @@ add_library(${ENGINE_NAME} SHARED ${SOURCES})
 target_include_directories(${ENGINE_NAME} 
     PUBLIC 
         ${CMAKE_CURRENT_SOURCE_DIR}/include
-        ${CMAKE_CURRENT_SOURCE_DIR}/third-party/spdlog/include
         ${CMAKE_CURRENT_BINARY_DIR}
 )
 

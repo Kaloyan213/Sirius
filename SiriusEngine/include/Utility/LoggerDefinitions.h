@@ -9,14 +9,19 @@
  */
 
 #pragma once
-#include "spdlog/spdlog.h"
-#include <memory.h>
 #include <stdint.h>
 
 namespace Sirius {
 
-using LogLevel = spdlog::level::level_enum; // Default log level is info
-using SpdLogger = std::shared_ptr<spdlog::logger>;
+enum class LogLevel : uint8_t {
+    trace = 0,
+    debug,
+    info,
+    warn,
+    error,
+    critical,
+    off
+};
 
-static constexpr const LogLevel defaultLogLevel = LogLevel::info;
+inline constexpr LogLevel defaultLogLevel = LogLevel::info;
 } // namespace Sirius

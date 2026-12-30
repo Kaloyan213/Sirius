@@ -2,7 +2,7 @@
 
 #include "Utility/Logger.h"
 
-Logger& SandboxLogger () {
-  static Logger instance ("Sandbox");
+Sirius::Logger& SandboxLogger() {
+  static Sirius::Logger instance("Sandbox");
   return instance;
 }

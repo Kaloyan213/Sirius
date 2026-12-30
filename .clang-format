@@ -1,0 +1,7 @@
+BasedOnStyle: LLVM
+
+# Reference alignment
+ReferenceAlignment: Left
+
+# Do not automatically infer pointer alignment from source files
+DerivePointerAlignment: false

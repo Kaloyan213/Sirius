@@ -1,5 +1,11 @@
-/* 
- * Copyright (c) Kaloyan Badankov
+/*
+ * Filename: EnvParser.h
+ * Path: /SiriusEngine/include/Utility
+ * Created Date: Wednesday, December 30th 2026, 1:00:21 am
+ * Author: Kaloyan Badankov
+ * Brief: Parses the enviornment variables for the executable
+ *
+ * Copyright (c) 2026 Kaloyan Badankov
  */
 
 #pragma once

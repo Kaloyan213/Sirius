@@ -3,16 +3,16 @@
  */
 
 #include "SandboxLogger.h"
-#include <Core/SiriusCoreMinial.h>
-  
-class SandboxApp : public Application {
+#include <Core/SiriusCoreMinimal.h>
+
+class SandboxApp : public Sirius::Application {
 protected:
   void OnInit() override {
-    SandboxLogger().Log(LogLevel::info, "Sandbox ready!");
+    SandboxLogger().Log(Sirius::LogLevel::info, "Sandbox ready!");
   }
 
   void OnTick() override {
-    SandboxLogger().Log(LogLevel::debug, "Sandbox ready!");
+    SandboxLogger().Log(Sirius::LogLevel::debug, "Sandbox ready!");
   }
 };
 

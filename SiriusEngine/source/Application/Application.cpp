@@ -1,54 +1,44 @@
-/* 
- * Copyright (c) Kaloyan Badankov
+/*
+ * Filename: Application.cpp
+ * Path: /SiriusEngine/source/Application
+ * Created Date: Wednesday, December 30th 2026, 1:04:13 am
+ * Author: Kaloyan Badankov
+ *
+ * Copyright (c) 2026 Kaloyan Badankov
  */
- 
+
 #include "Application/Application.h"
-#include "Utility/Logger.h"
 #include "Application/Config.h"
+#include "Utility/Logger.h"
 
-inline namespace SiriusAPI {
+namespace Sirius {
 
-Application::Application() {
- 
-    
-}
-
+Application::Application() {}
 
 int Application::Run() {
-    while (!exitRequested) {
-        OnTick ();
-    };
+  while (!exitRequested) {
+    OnTick();
+  };
 
-    Deinit ();
-    return true;
+  Deinit();
+  return true;
 }
 
-int Application::Initialize()
-{
-    Sirius::Config::ReadAllConfigs (true);
-    Logger::Init();
-    CoreLogger().Log(LogLevel::info, "Engine Initialized!");
-    
-    OnInit ();
-    return 0;
+int Application::Initialize() {
+  Config::ReadAllConfigs(true);
+  Logger::Init();
+  CoreLogger().Log(LogLevel::info, "Engine Initialized!");
+
+  OnInit();
+  return 0;
 }
 
-void Application::OnInit()
-{
-}
+void Application::OnInit() {}
 
-void Application::OnTick()
-{
-}
+void Application::OnTick() {}
 
-void Application::Shutdown()
-{
-    exitRequested = true;
-}
+void Application::Shutdown() { exitRequested = true; }
 
-void Application::Deinit()
-{
-    
-}
+void Application::Deinit() {}
 
-} // namespace SiriusAPI
+} // namespace Sirius
